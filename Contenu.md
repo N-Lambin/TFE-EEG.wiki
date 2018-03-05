@@ -4,5 +4,7 @@
 ![Casque EEG](https://i.imgur.com/nqVbzTM.jpg)
 2. La boite contenant les électrodes
 ![Boite d'électrodes](https://i.imgur.com/ftXAzBN.jpg)
-3. Les électrodes
+3. Les électrodes (x16)
 ![Electrodes](https://i.imgur.com/QAJtne7.jpg)
+4. Le dongle USB
+![Dongle USB](https://i.imgur.com/sa6cDNH.jpg)
