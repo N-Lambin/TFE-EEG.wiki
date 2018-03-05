@@ -1,1 +1,2 @@
 # Bienvenue sur le wiki !!
+Le but de ce wiki est d'aider les futurs utilisateurs du projet mais aussi toute personne souhaitant utiliser le casque EEG [Epoc+](https://www.emotiv.com/epoc/) de la marque Emotiv  
