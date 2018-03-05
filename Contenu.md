@@ -8,3 +8,7 @@
 ![Electrodes](https://i.imgur.com/QAJtne7.jpg)
 4. Le dongle USB
 ![Dongle USB](https://i.imgur.com/sa6cDNH.jpg)
+5. Le câble USB
+![Câble USB](https://i.imgur.com/oO2fQ4M.jpg)
+6. Le sérum physiologique
+![Sérum physiologique](https://i.imgur.com/Kj5oTiB.jpg)
