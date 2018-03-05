@@ -2,3 +2,5 @@
 ![Photo de la boite](https://i.imgur.com/SZUXNci.jpg)
 1. Le casque EEG Epoc+
 ![Casque EEG](https://i.imgur.com/nqVbzTM.jpg)
+2. La boite contenant les électrodes
+![Boite d'électrodes](https://i.imgur.com/ftXAzBN.jpg)
